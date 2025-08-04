@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SmartSQLChatBot</title>
+  <style>
+    body { font-family: Arial; background: #1e1e2f; color: #eee; padding: 20px; }
+    h1 { color: #80d8ff; }
+    input, button { padding: 10px; margin-top: 10px; font-size: 16px; width: 100%; }
+    #output { margin-top: 20px; white-space: pre-wrap; background: #292942; padding: 10px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <h1>🤖 SmartSQLChatBot</h1>
+  <p>Ask a question and get a SQL result (simulated)</p>
+  <input id="query" placeholder="e.g., Show all employees in HR" />
+  <button onclick="run()">Run</button>
+  <div id="output">Output will appear here...</div>
+
+  <script>
+    function run() {
+      const q = document.getElementById("query").value;
+      document.getElementById("output").innerText = "Simulating SQL for: " + q + "\nSELECT * FROM employees WHERE department = 'HR';";
+    }
+  </script>
+</body>
+</html>

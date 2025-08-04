@@ -1,0 +1,2 @@
+openai>=1.0.0  # Optional, for NLP SQL generation
+sqlite3        # Built-in, but noted for awareness
